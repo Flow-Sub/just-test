@@ -21,7 +21,7 @@ const paths = [
     surface: "bg-[#fff1ec]", ink: "text-[#b74c36]", accent: "bg-[#b74c36]", outline: "border-[#f2dcd3]",
     skills: ["Amazon", "Online stores", "TikTok Shop"],
     courses: [
-      { title: "Amazon UAE Mastery", description: "Explore selling in the Gulf market.", to: "/marketing/amazon-uae" },
+      { title: "Amazon USA/UK Mastery", description: "Explore selling in the USA and UK markets.", to: "/marketing/amazon-usa-uk" },
       { title: "Amazon FBA Wholesale", description: "Understand sourcing and fulfillment.", to: "/marketing/amazon-fba" },
       { title: "TikTok Shop Selling", description: "Connect content with commerce.", to: "/marketing/tiktok-shop" },
     ],
@@ -76,7 +76,7 @@ const Programs = () => (
       </div>
       <div className="mt-8 flex flex-col items-center justify-between gap-5 rounded-2xl border border-slate-200 bg-[#f6f8f7] p-5 sm:flex-row sm:p-6">
         <div className="flex items-center gap-4"><span className="hidden h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white text-emerald-700 sm:flex"><Compass size={22} /></span><div><h3 className="text-sm font-semibold text-slate-900">Not sure where to start?</h3><p className="mt-1 text-sm text-slate-500">Tell us your goals. We will help you find your fit.</p></div></div>
-        <Link to="/book-call" className="inline-flex shrink-0 items-center gap-3 rounded-xl bg-white px-5 py-3 text-sm font-semibold text-slate-800 ring-1 ring-slate-200 transition hover:text-emerald-800 hover:ring-emerald-300">Get free guidance <ArrowUpRight size={16} /></Link>
+        <a href="https://cal.com/empowerx-pycdqd/15min" className="inline-flex shrink-0 items-center gap-3 rounded-xl bg-white px-5 py-3 text-sm font-semibold text-slate-800 ring-1 ring-slate-200 transition hover:text-emerald-800 hover:ring-emerald-300">Get free guidance <ArrowUpRight size={16} /></a>
       </div>
     </div>
   </section>

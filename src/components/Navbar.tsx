@@ -6,7 +6,6 @@ import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel,
 
 const navigation = [
   { to: "/services", label: "Services" },
-  { to: "/kids-club", label: "Kids Club" },
   { to: "/about", label: "About" },
   { to: "/certifications", label: "Certifications" },
   { to: "/location", label: "Location" },
@@ -47,14 +46,14 @@ const Navbar = () => {
             <a href="/#contact-us" onClick={contact} className="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-600 hover:bg-slate-50">Contact</a>
           </div>
           <div className="flex shrink-0 items-center gap-2 sm:gap-3">
-            <Link to="/book-call" className="hidden items-center gap-2 rounded-xl bg-slate-900 px-5 py-3 text-sm font-semibold text-white transition hover:bg-emerald-800 sm:inline-flex"><Phone size={15} />Book a Call<ArrowUpRight size={15} /></Link>
+            <a href="https://cal.com/empowerx-pycdqd/15min" className="hidden items-center gap-2 rounded-xl bg-slate-900 px-5 py-3 text-sm font-semibold text-white transition hover:bg-emerald-800 sm:inline-flex"><Phone size={15} />Book a Call<ArrowUpRight size={15} /></a>
             <button type="button" aria-label={isMenuOpen ? "Close navigation" : "Open navigation"} aria-expanded={isMenuOpen} aria-controls="mobile-navigation" onClick={() => setIsMenuOpen(!isMenuOpen)} className="flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50 xl:hidden">{isMenuOpen ? <X size={21} /> : <Menu size={21} />}</button>
           </div>
         </div>
         {isMenuOpen && <div id="mobile-navigation" className="max-h-[calc(100dvh-5rem)] overflow-y-auto overscroll-contain border-t border-slate-100 pb-5 pt-4 xl:hidden">
           <p className="mb-3 px-3 text-[10px] font-semibold tracking-widest text-slate-400">EXPLORE EMPOWERX</p>
           <div className="grid gap-1 sm:grid-cols-2">{[{to: "/ecommerce", label: "eCommerce Training"}, {to: "/marketing", label: "Digital Marketing"}, {to: "/trading", label: "Trading"}, ...navigation].map(item => <NavLink key={item.to} to={item.to} className={navClass}>{item.label}</NavLink>)}<a href="/#contact-us" onClick={contact} className="px-3 py-2.5 text-sm font-medium text-slate-600">Contact Us</a></div>
-          <Link to="/book-call" className="mt-4 flex items-center justify-center gap-2 rounded-xl bg-slate-900 p-3 text-sm font-semibold text-white sm:hidden">Book a Call<ArrowUpRight size={16} /></Link>
+          <a href="https://cal.com/empowerx-pycdqd/15min" className="mt-4 flex items-center justify-center gap-2 rounded-xl bg-slate-900 p-3 text-sm font-semibold text-white sm:hidden">Book a Call<ArrowUpRight size={16} /></a>
         </div>}
       </nav>
     </header>

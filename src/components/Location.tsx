@@ -23,8 +23,8 @@ const Location = () => {
                   <h4 className="font-semibold">Address</h4>
                   <p className="text-gray-600">DHA Phase 5, Lahore, Pakistan</p>
                   <p className="text-gray-500 text-sm mt-1">
-                    C, EmpowerX by Zohaib Ashfaq, 93, CCA St 5,<br />
-                    Sector Phase 5 D.H.A, Lahore, 54910
+                    EmpowerX, 93 CCA, Street 5,<br />
+                    DHA Phase 5, Lahore, 54910, Pakistan
                   </p>
                 </div>
               </div>

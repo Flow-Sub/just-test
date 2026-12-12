@@ -202,10 +202,6 @@ const WebDevelopment = () => {
                     <p className="text-lg">Online & On Campus</p>
                   </div>
                   
-                  <div className="pt-2">
-                    <h4 className="font-bold text-2xl text-empower-red">45,000 PKR</h4>
-                  </div>
-                  
                   <Link to="/apply" className="block">
                     <Button className="w-full btn-cta text-lg py-6">Apply Now</Button>
                   </Link>

@@ -31,7 +31,7 @@ const programs = {
   ECommerce: [
     "Complete SEO Training",
     "Google Ads Boot Camp",
-    "Amazon UAE Mastery",
+    "Amazon USA/UK Mastery",
     "Amazon FBA Wholesale",
     "TikTok Shop Selling",
     "Social Media Marketing Essentials",
@@ -82,12 +82,6 @@ const programs = {
     "Forex Trading Mastery",
     "Options Trading Bootcamp",
     "Crypto Trading Essentials",
-  ],
-  KidsClubs: [
-    "Basic Coding Scratch Level",
-    "Game Development",
-    "Artificial Intelligence (AI)",
-    "Web Designing & Development",
   ],
   Services: [
     "SEO Consultation",
@@ -322,7 +316,6 @@ const Apply = () => {
                         <SelectItem value="Certifications">Certifications</SelectItem>
                         <SelectItem value="ECommerce">E-Commerce</SelectItem>
                         <SelectItem value="Trading">Trading</SelectItem>
-                        <SelectItem value="KidsClubs">Kids Clubs</SelectItem>
                         <SelectItem value="Services">Services</SelectItem>
                       </SelectContent>
                     </Select>

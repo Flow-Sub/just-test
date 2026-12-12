@@ -67,13 +67,13 @@ const Services = () => {
                 <p className="text-gray-600 text-base leading-relaxed">{service.description}</p>
               </CardContent>
               <CardFooter className="px-6 pb-6 mt-auto">
-                <Link to="/book-call" className="w-full">
+                <a href="https://cal.com/empowerx-pycdqd/15min" className="w-full">
                   <Button 
                     className="w-full bg-slate-900 hover:bg-slate-800 text-white font-semibold py-3 text-lg rounded-lg transition-all"
                   >
                     Let?s Talk
                   </Button>
-                </Link>
+                </a>
               </CardFooter>
               {/* Glowing Border on Hover */}
               <div className="absolute inset-0 border-4 border-transparent group-hover:border-empower-green/30 rounded-2xl transition-all duration-300 pointer-events-none" />

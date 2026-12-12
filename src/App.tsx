@@ -10,7 +10,7 @@ import Marketing from "./pages/Marketing";
 import SEOTraining from "./pages/marketing/SEOTraining";
 import GoogleAdsBootcamp from "./pages/marketing/GoogleAdsBootcamp";
 import DigitalMarketingAI from "./pages/marketing/DigitalMarketingAI";
-import AmazonUae from "./pages/marketing/AmazonUae";
+import AmazonUsaUk from "./pages/marketing/AmazonUsaUk";
 import AmazonFba from "./pages/marketing/AmazonFba";
 import TikTokShop from "./pages/marketing/TikTokShop";
 import KindlePublishing from "./pages/marketing/KindlePublishing";
@@ -27,7 +27,6 @@ import About from "./pages/About";
 import Location from "./pages/Location";
 import BookCall from "./pages/BookCall";
 import WebDevelopment from "./pages/certifications/WebDevelopment";
-import KidsClub from "./pages/KidsClub";
 import Trading from "./pages/Trading";
 
 const queryClient = new QueryClient();
@@ -47,7 +46,7 @@ const App = () => (
           <Route path="/marketing/complete-seo-training" element={<SEOTraining />} />
           <Route path="/marketing/google-ads-bootcamp" element={<GoogleAdsBootcamp />} />
           <Route path="/marketing/digital-marketing-ai" element={<DigitalMarketingAI />} />
-          <Route path="/marketing/amazon-uae" element={<AmazonUae />} />
+          <Route path="/marketing/amazon-usa-uk" element={<AmazonUsaUk />} />
           <Route path="/marketing/amazon-fba" element={<AmazonFba />} />
           <Route path="/marketing/tiktok-shop" element={<TikTokShop />} />
           <Route path="/marketing/kindle-publishing" element={<KindlePublishing />} />
@@ -73,8 +72,7 @@ const App = () => (
           <Route path="/location" element={<Location />} />
           <Route path="/book-call" element={<BookCall />} />
           
-          {/* Kids and Trading Routes */}
-          <Route path="/kids-club" element={<KidsClub />} />
+          {/* Trading Routes */}
           <Route path="/trading" element={<Trading />} />
           
           {/* Catch-All Route */}

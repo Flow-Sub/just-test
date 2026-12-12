@@ -413,7 +413,7 @@ const Services = () => {
                       View Details
                     </Button>
                     <Button asChild className="flex-1 btn-cta shadow-md">
-                      <Link to="/book-call">Hire Us Now</Link>
+                      <a href="https://cal.com/empowerx-pycdqd/15min">Hire Us Now</a>
                     </Button>
                   </div>
                 </CardContent>
@@ -447,9 +447,9 @@ const Services = () => {
               </div>
               
               <div className="flex justify-center">
-                <Link to="/book-call">
+                <a href="https://cal.com/empowerx-pycdqd/15min">
                   <Button size="lg" className="btn-cta shadow-lg py-6 px-8 text-lg">Schedule a Consultation</Button>
-                </Link>
+                </a>
               </div>
             </div>
           </div>

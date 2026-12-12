@@ -5,16 +5,16 @@ import { Button } from "@/components/ui/button";
 import { CheckCircle, Award } from "lucide-react";
 import { Link } from "react-router-dom";
 
-const AmazonUae = () => {
+const AmazonUsaUk = () => {
   return (
     <div className="min-h-screen">
       <Navbar />
       <main>
         <div className="bg-gradient-to-r from-empower-red to-empower-green py-16">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">Amazon UAE Mastery Bootcamp</h1>
+            <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">Amazon USA/UK Mastery Bootcamp</h1>
             <p className="text-xl text-white/90 max-w-3xl mx-auto">
-              Master e-commerce on Amazon UAE and Noon Marketplace with expert strategies for the Gulf market.
+              Master e-commerce on Amazon in the USA and UK with expert strategies for the USA and UK markets.
             </p>
           </div>
         </div>
@@ -24,21 +24,21 @@ const AmazonUae = () => {
             <div className="lg:col-span-2">
               <h2 className="text-3xl font-bold mb-6">Program Overview</h2>
               <p className="text-lg text-gray-600 mb-6">
-                The Amazon UAE Mastery Bootcamp by EMPOWER is a comprehensive 12-class course designed to equip you with the skills to excel in e-commerce on Amazon UAE and Noon Marketplace. Learn product hunting, sourcing, listing, and advanced marketing strategies tailored for the Gulf region.
+                The Amazon USA/UK Mastery Bootcamp by EMPOWER is a comprehensive 12-class course designed to equip you with the skills to excel in e-commerce on Amazon in the USA and UK. Learn product hunting, sourcing, listing, and advanced marketing strategies tailored for the USA and UK markets.
               </p>
               
               <div className="mb-8">
                 <h3 className="text-xl font-semibold mb-4">What You'll Learn</h3>
                 <ul className="space-y-3">
                   {[
-                    "Introduction to eCommerce & Amazon UAE",
+                    "Introduction to eCommerce & Amazon USA/UK",
                     "Company and Trademark Registration",
                     "Advanced Product Hunting Techniques",
                     "Local and Alibaba Sourcing Strategies",
                     "Product Listing Optimization",
                     "Shipping and 3PL Logistics",
                     "PPC Campaigns and Product Launch",
-                    "Noon Marketplace Selling Strategies",
+                    "Amazon USA/UK Selling Strategies",
                   ].map((item, index) => (
                     <li key={index} className="flex items-start">
                       <CheckCircle className="h-5 w-5 text-empower-green mr-2 mt-0.5 flex-shrink-0" />
@@ -60,7 +60,7 @@ const AmazonUae = () => {
                     "Access to Enablers Product Approval System",
                     "Private community support on Facebook",
                     "Practical assignments on product hunting and listing",
-                    "Final project: Launch a product on Amazon UAE",
+                    "Final project: Launch a product on Amazon USA/UK",
                   ].map((item, index) => (
                     <li key={index} className="flex items-start">
                       <CheckCircle className="h-5 w-5 text-empower-green mr-2 mt-0.5 flex-shrink-0" />
@@ -77,8 +77,8 @@ const AmazonUae = () => {
                 </p>
                 <ul className="space-y-3">
                   {[
-                    "Amazon UAE Seller",
-                    "Noon Marketplace Specialist",
+                    "Amazon USA/UK Seller",
+                    "Amazon Marketplace Specialist",
                     "E-Commerce Manager",
                     "Product Sourcing Consultant",
                     "Freelance E-Commerce Expert",
@@ -98,7 +98,7 @@ const AmazonUae = () => {
                 </div>
                 <p className="text-gray-600">
                   Upon successful completion of the program and passing the final assessment, you'll receive 
-                  the EMPOWER Org Amazon UAE Mastery Certification, recognized by our industry partners.
+                  the EMPOWER Org Amazon USA/UK Mastery Certification, recognized by our industry partners.
                 </p>
               </div>
             </div>
@@ -124,9 +124,6 @@ const AmazonUae = () => {
                   <div>
                     <h4 className="font-semibold text-gray-700">Mode Of Training</h4>
                     <p className="text-lg">Online & On Campus</p>
-                  </div>
-                  <div className="pt-2">
-                    <h4 className="font-bold text-2xl text-empower-red"><s>45,000 PKR</s> 42,000 PKR with discount</h4>
                   </div>
                   <Link to="/apply" className="block">
                     <Button className="w-full btn-cta text-lg py-6">Apply Now</Button>
@@ -174,11 +171,11 @@ const AmazonUae = () => {
                     </div>
                     <div>
                       <h4 className="font-bold">Student Name</h4>
-                      <p className="text-sm text-gray-500">Amazon UAE Seller</p>
+                      <p className="text-sm text-gray-500">Amazon USA/UK Seller</p>
                     </div>
                   </div>
                   <p className="text-gray-600 italic">
-                    "The Amazon UAE Mastery Bootcamp at EMPOWER Org helped me launch my first product successfully. The Gulf-specific strategies were invaluable."
+                    "The Amazon USA/UK Mastery Bootcamp at EMPOWER Org helped me launch my first product successfully. The USA/UK-specific strategies were invaluable."
                   </p>
                 </div>
               ))}
@@ -189,9 +186,9 @@ const AmazonUae = () => {
         <div className="py-16">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold mb-4">Ready to Dominate Amazon UAE?</h2>
+              <h2 className="text-3xl font-bold mb-4">Ready to Dominate Amazon USA/UK?</h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Join EMPOWER’s Amazon UAE Mastery Bootcamp and start your e-commerce journey today.
+                Join EMPOWER’s Amazon USA/UK Mastery Bootcamp and start your e-commerce journey today.
               </p>
             </div>
             <div className="flex justify-center">
@@ -207,4 +204,4 @@ const AmazonUae = () => {
   );
 };
 
-export default AmazonUae;
+export default AmazonUsaUk;

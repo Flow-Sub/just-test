@@ -27,12 +27,12 @@ const BookCall = () => {
               <div className="h-1 w-24 bg-gradient-to-r from-empower-red to-empower-green mx-auto mt-6 rounded-full animate-fade-in"></div>
             </div>
 
-            {/* Calendly Embed */}
+            {/* Cal.com Embed */}
             <div className="bg-white p-8 rounded-lg shadow-2xl backdrop-blur-sm bg-opacity-90 transform hover:scale-[1.02] transition-all duration-300">
               <iframe
-                src="https://calendly.com/hrvset/30min"
+                src="https://cal.com/empowerx-pycdqd/15min"
                 className="w-full h-[900px] border-0"
-                title="Calendly Booking"
+                title="EmpowerX 15-minute booking"
               ></iframe>
             </div>
           </div>

@@ -34,13 +34,13 @@ import { Link } from "react-router-dom";
 const allProgramsAndServices = [
   // E-commerce programs
   {
-    id: "amazon-uae",
+    id: "amazon-usa-uk",
     type: "program",
-    title: "Amazon UAE Mastery Bootcamp",
+    title: "Amazon USA/UK Mastery Bootcamp",
     date: "April 05, 2025",
-    description: "Want to sell in the Gulf? Learn Amazon Gulf UAE selling and create your brand in an active market.",
+    description: "Want to sell in the USA and UK? Learn Amazon USA/UK selling and create your brand in an active market.",
     icon: ShoppingCart,
-    slug: "amazon-uae",
+    slug: "amazon-usa-uk",
     bgImage: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1920&auto=format&fit=crop",
   },
   {

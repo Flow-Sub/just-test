@@ -72,8 +72,8 @@ const Footer = () => {
               </li>
               <li className="flex items-start">
                 <Mail size={16} className="mr-3 mt-1 shrink-0 text-emerald-400" />
-                <a href="mailto:empowergroup9595@gmail.com" className="text-slate-400 break-words hover:text-emerald-300 transition-colors">
-                empowergroup9595@gmail.com
+                <a href="mailto:Empowerx01@gmail.com" className="text-slate-400 break-words hover:text-emerald-300 transition-colors">
+                Empowerx01@gmail.com
                 </a>
               </li>
               <li className="flex items-start">

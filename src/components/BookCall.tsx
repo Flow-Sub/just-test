@@ -148,8 +148,8 @@ const BookCall = () => {
                 <h3 className="text-lg font-bold text-white">Email Us</h3>
                 <p className="text-slate-300 text-sm leading-relaxed mt-2">
                   Reach out anytime at{" "}
-                  <a href="mailto:empowergroup9595@gmail.com" className="text-emerald-300 break-all hover:underline">
-                    empowergroup9595@gmail.com
+                  <a href="mailto:Empowerx01@gmail.com" className="text-emerald-300 break-all hover:underline">
+                    Empowerx01@gmail.com
                   </a>
                 </p>
               </div>

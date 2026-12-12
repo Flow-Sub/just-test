@@ -23,7 +23,7 @@ const Location = () => {
                   <h4 className="font-semibold">Address</h4>
                   <p className="text-gray-600">DHA Phase 5, Lahore, Pakistan</p>
                   <p className="text-gray-500 text-sm mt-1">
-                    C, Empower Group by Salman Ashraf, 93, CCA St 5,<br />
+                    C, Empower Group by Zohaib Ashfaq, 93, CCA St 5,<br />
                     Sector Phase 5 D.H.A, Lahore, 54910
                   </p>
                 </div>
@@ -33,7 +33,7 @@ const Location = () => {
                 <Mail className="w-5 h-5 shrink-0 text-empower-green mr-3 mt-1" />
                 <div>
                   <h4 className="font-semibold">Email</h4>
-                  <a href="mailto:empowergroup9595@gmail.com" className="text-sm break-all text-gray-600 hover:text-empower-green">empowergroup9595@gmail.com</a>
+                  <a href="mailto:Empowerx01@gmail.com" className="text-sm break-all text-gray-600 hover:text-empower-green">Empowerx01@gmail.com</a>
                 </div>
               </div>
               

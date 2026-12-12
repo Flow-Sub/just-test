@@ -23,7 +23,7 @@ const Location = () => {
                   <h4 className="font-semibold">Address</h4>
                   <p className="text-gray-600">DHA Phase 5, Lahore, Pakistan</p>
                   <p className="text-gray-500 text-sm mt-1">
-                    C, Empower Group by Zohaib Ashfaq, 93, CCA St 5,<br />
+                    C, EmpowerX by Zohaib Ashfaq, 93, CCA St 5,<br />
                     Sector Phase 5 D.H.A, Lahore, 54910
                   </p>
                 </div>
@@ -52,7 +52,7 @@ const Location = () => {
                   <p className="text-gray-600">Our programs are available worldwide</p>
                 </div>
               </div>
-            </div><a href="https://www.google.com/maps/search/?api=1&amp;query=Empower+Group+DHA+Phase+5+Lahore" target="_blank" rel="noopener noreferrer" className="mt-7 inline-flex rounded-xl bg-white border border-slate-200 px-5 py-3 text-sm font-semibold hover:border-empower-green">Get directions</a>
+            </div><a href="https://www.google.com/maps/search/?api=1&amp;query=EmpowerX+DHA+Phase+5+Lahore" target="_blank" rel="noopener noreferrer" className="mt-7 inline-flex rounded-xl bg-white border border-slate-200 px-5 py-3 text-sm font-semibold hover:border-empower-green">Get directions</a>
           </div>
           
           <div className="lg:col-span-3 min-h-[320px] md:min-h-[420px] rounded-3xl border border-slate-200 shadow-sm overflow-hidden">

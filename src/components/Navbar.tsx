@@ -30,10 +30,10 @@ const Navbar = () => {
   return <>
     <header className="sticky top-0 z-40 border-b border-slate-200/70 bg-white/95 shadow-[0_4px_24px_-16px_rgba(15,23,42,0.2)] backdrop-blur-xl">
       <nav aria-label="Main navigation" className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex h-20 items-center justify-between gap-5">
+        <div className="flex h-20 items-center justify-between gap-3 sm:gap-5">
           <Link to="/" className="flex shrink-0 items-center gap-3" aria-label="EmpowerX home">
-            <img src="/empower-logo.jpeg" alt="" className="h-12 w-12 rounded-full ring-1 ring-slate-200 ring-offset-2" />
-            <div><span className="text-xl font-bold tracking-tight text-slate-900">Empower<span className="text-empower-red">X</span></span><p className="mt-0.5 text-[10px] font-medium tracking-[0.16em] text-slate-500">LEARN. BUILD. GROW.</p></div>
+            <img src="/empower-logo.jpeg" alt="" width="48" height="48" className="h-12 w-12 rounded-full object-contain" />
+            <span className="text-xl font-bold tracking-tight text-slate-900">Empower<span className="text-empower-red">X</span></span>
           </Link>
           <div className="hidden items-center gap-0.5 xl:flex">
             <DropdownMenu>
@@ -46,12 +46,12 @@ const Navbar = () => {
             {navigation.map(item => <NavLink key={item.to} to={item.to} className={navClass}>{item.label}</NavLink>)}
             <a href="/#contact-us" onClick={contact} className="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-600 hover:bg-slate-50">Contact</a>
           </div>
-          <div className="flex items-center gap-3">
+          <div className="flex shrink-0 items-center gap-2 sm:gap-3">
             <Link to="/book-call" className="hidden items-center gap-2 rounded-xl bg-slate-900 px-5 py-3 text-sm font-semibold text-white transition hover:bg-emerald-800 sm:inline-flex"><Phone size={15} />Book a Call<ArrowUpRight size={15} /></Link>
             <button type="button" aria-label={isMenuOpen ? "Close navigation" : "Open navigation"} aria-expanded={isMenuOpen} aria-controls="mobile-navigation" onClick={() => setIsMenuOpen(!isMenuOpen)} className="flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50 xl:hidden">{isMenuOpen ? <X size={21} /> : <Menu size={21} />}</button>
           </div>
         </div>
-        {isMenuOpen && <div id="mobile-navigation" className="max-h-[calc(100dvh-6rem)] overflow-y-auto border-t border-slate-100 pb-5 pt-4 xl:hidden">
+        {isMenuOpen && <div id="mobile-navigation" className="max-h-[calc(100dvh-5rem)] overflow-y-auto overscroll-contain border-t border-slate-100 pb-5 pt-4 xl:hidden">
           <p className="mb-3 px-3 text-[10px] font-semibold tracking-widest text-slate-400">EXPLORE EMPOWERX</p>
           <div className="grid gap-1 sm:grid-cols-2">{[{to: "/ecommerce", label: "eCommerce Training"}, {to: "/marketing", label: "Digital Marketing"}, {to: "/trading", label: "Trading"}, ...navigation].map(item => <NavLink key={item.to} to={item.to} className={navClass}>{item.label}</NavLink>)}<a href="/#contact-us" onClick={contact} className="px-3 py-2.5 text-sm font-medium text-slate-600">Contact Us</a></div>
           <Link to="/book-call" className="mt-4 flex items-center justify-center gap-2 rounded-xl bg-slate-900 p-3 text-sm font-semibold text-white sm:hidden">Book a Call<ArrowUpRight size={16} /></Link>

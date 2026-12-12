@@ -1,39 +1,29 @@
 import { Link } from "react-router-dom";
-import { ArrowUpRight, ArrowRight, Check, ShoppingBag, GraduationCap, Sparkles } from "lucide-react";
+import { ArrowUpRight, ArrowRight, Check, ShoppingBag, GraduationCap, Sparkles, Globe2, TrendingUp } from "lucide-react";
 
 const Hero = () => (
   <section aria-labelledby="hero-title" className="relative overflow-hidden bg-[#f6f8f7]">
-    <div aria-hidden="true" className="pointer-events-none absolute -right-32 -top-32 h-[600px] w-[600px] rounded-full bg-emerald-100/60 blur-3xl" />
+    <div aria-hidden="true" className="pointer-events-none absolute -right-32 -top-32 h-[600px] w-[600px] rounded-full bg-indigo-100/60 blur-3xl" />
     <div className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 md:py-20 lg:px-8 lg:py-24">
       <div className="grid items-center gap-12 lg:grid-cols-[1.08fr_1fr] lg:gap-14">
         <div>
-          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-white px-3.5 py-2 text-[11px] font-semibold tracking-wide text-emerald-800 sm:text-xs"><Sparkles size={14} /> BIG DREAMS START WITH ONE SKILL</div>
-          <h1 id="hero-title" className="text-[2.75rem] font-bold leading-[1.06] tracking-[-0.04em] text-slate-900 sm:text-6xl lg:text-[4.25rem]">Learn a skill.<br />Build your future.<br /><span className="text-empower-green">Aim for dollars.</span></h1>
-          <p className="mt-6 max-w-lg text-base leading-relaxed text-slate-600 sm:text-lg">Your next opportunity could start here. Learn eCommerce, digital marketing, or tech skills with practical training, then explore freelance work and global clients.</p>
+          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-indigo-200 bg-indigo-50 px-3.5 py-2 text-[11px] font-semibold tracking-wide text-indigo-700 sm:text-xs"><Sparkles size={14} /> BIG DREAMS START WITH ONE SKILL</div>
+          <h1 id="hero-title" className="text-[2.75rem] font-bold leading-[1.06] tracking-[-0.04em] text-slate-900 sm:text-6xl lg:text-[4.25rem]">Build skills.<br /><span className="text-[#df2334]">Launch a business.</span><br /><span className="text-[#4055e8]">Go global.</span></h1>
+          <p className="mt-6 max-w-lg text-base leading-relaxed text-slate-600 sm:text-lg">Start your journey in Amazon, online business, and digital skills. Get practical training to build a business, work with global clients, and explore earning in dollars.</p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <a href="#programs" className="inline-flex items-center justify-center gap-3 rounded-xl bg-slate-900 px-6 py-4 text-sm font-semibold text-white shadow-lg shadow-slate-900/10 transition hover:-translate-y-0.5 hover:bg-emerald-800">Find my course <ArrowUpRight size={18} /></a>
-            <Link to="/book-call" className="inline-flex items-center justify-center gap-3 rounded-xl border border-slate-300 bg-white px-6 py-4 text-sm font-semibold text-slate-800 transition hover:border-emerald-600">Talk to an advisor <ArrowRight size={18} /></Link>
+            <a href="#programs" className="inline-flex items-center justify-center gap-3 rounded-xl bg-[#4055e8] px-6 py-4 text-sm font-semibold text-white shadow-lg shadow-indigo-600/20 transition hover:-translate-y-0.5 hover:bg-[#3043ca]">Find my course <ArrowUpRight size={18} /></a>
+            <Link to="/book-call" className="inline-flex items-center justify-center gap-3 rounded-xl border border-indigo-200 bg-white px-6 py-4 text-sm font-semibold text-indigo-700 transition hover:border-indigo-400 hover:bg-indigo-50">Talk to an advisor <ArrowRight size={18} /></Link>
           </div>
-          <div className="mt-7 flex flex-wrap gap-x-5 gap-y-3 text-xs font-medium text-slate-600">{["Practical training", "Expert guidance", "Skills for global work"].map(item => <span key={item} className="flex items-center gap-1.5"><Check size={15} className="text-emerald-600" />{item}</span>)}</div>
-          <Link to="/certifications" className="mt-7 inline-flex items-center gap-2 border-t border-slate-200 pt-5 text-sm font-medium text-slate-600 hover:text-emerald-800"><GraduationCap size={20} className="text-empower-green" />Explore our certification courses<ArrowUpRight size={15} /></Link>
+          <div className="mt-7 flex flex-wrap gap-x-5 gap-y-3 text-xs font-medium text-slate-600">{["Practical training", "Expert guidance", "Skills for global work"].map(item => <span key={item} className="flex items-center gap-1.5"><Check size={15} className="text-indigo-600" />{item}</span>)}</div>
+          <Link to="/certifications" className="mt-7 inline-flex items-center gap-2 border-t border-indigo-100 pt-5 text-sm font-semibold text-indigo-700 transition hover:text-indigo-900"><GraduationCap size={20} className="text-indigo-600" />Explore our certification courses<ArrowUpRight size={15} /></Link>
         </div>
-        <div className="relative mx-auto w-full max-w-lg lg:max-w-none">
-          <div aria-hidden="true" className="absolute -inset-3 rotate-2 rounded-[2rem] bg-emerald-100/70 sm:-inset-4" />
-          <article className="relative overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-[0_24px_70px_-30px_rgba(15,65,45,0.3)]">
-            <div className="flex items-center justify-between gap-3 border-b border-slate-100 px-5 py-4 sm:px-6">
-              <span className="inline-flex items-center gap-2 text-[10px] font-bold tracking-[0.14em] text-emerald-800"><span className="h-2 w-2 rounded-full bg-emerald-500" /> LEARN IT. BUILD IT. LAUNCH IT.</span>
-              <ShoppingBag size={19} className="shrink-0 text-emerald-700" />
-            </div>
-            <div className="bg-[#f7faf5] px-3 pt-3 sm:px-4 sm:pt-4">
-              <img src="/shopify-training.png" alt="Shopify eCommerce training" width="1024" height="758" className="aspect-[1024/758] w-full rounded-2xl object-contain" fetchPriority="high" />
-            </div>
-            <div className="p-5 sm:p-6">
-              <div className="mb-3 flex flex-wrap gap-2"><span className="rounded-full bg-emerald-50 px-3 py-1 text-[10px] font-semibold text-emerald-800">SHOPIFY & E-COMMERCE</span><span className="rounded-full bg-slate-100 px-3 py-1 text-[10px] font-medium text-slate-600">Practical training</span></div>
-
-              <Link to="/marketing/shopify-dropshipping" className="flex items-center justify-between gap-3 rounded-xl bg-[#123b30] px-5 py-3.5 text-sm font-semibold text-white transition hover:bg-emerald-800">Explore Shopify training <ArrowUpRight size={18} /></Link>
-              <div className="mt-4 flex items-center justify-center gap-2 text-[11px] text-slate-500"><GraduationCap size={15} className="text-emerald-700" /> Learn the skills. Build your own opportunities.</div>
-            </div>
-          </article>
+        <div className="relative mx-auto w-full max-w-xl py-6 sm:px-3 lg:max-w-none">
+          <Link to="/marketing/amazon-fba" aria-label="Explore Amazon business training" className="group block focus-visible:rounded-xl">
+            <img src="/amazon-training.jpeg" alt="EmpowerX fast-track Amazon training: business setup, product research, sourcing, listings, and growth" width="1152" height="864" className="h-auto w-full object-contain transition-transform duration-500 group-hover:scale-[1.015] motion-reduce:transform-none" fetchPriority="high" />
+          </Link>
+          <Link to="/marketing/amazon-fba" className="absolute -top-1 left-2 inline-flex items-center gap-2 rounded-full border border-slate-100 bg-white px-3 py-2 text-xs font-semibold text-slate-800 shadow-lg transition hover:bg-orange-50 motion-safe:animate-float sm:-left-5 sm:px-4 sm:py-3"><ShoppingBag size={18} className="text-orange-500" />Amazon & Business<ArrowUpRight size={14} /></Link>
+          <span aria-hidden="true" className="pointer-events-none absolute right-1 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-white text-indigo-600 shadow-lg motion-safe:animate-float sm:-right-3 sm:h-12 sm:w-12" style={{animationDelay: "1s"}}><Globe2 size={23} /></span>
+          <Link to="/book-call" className="absolute -bottom-2 right-2 inline-flex items-center gap-2 rounded-full border border-slate-100 bg-white px-3 py-2.5 text-xs font-semibold text-slate-800 shadow-lg transition hover:bg-indigo-50 motion-safe:animate-float sm:-right-4 sm:px-4 sm:py-3" style={{animationDelay: "1.5s"}}><TrendingUp size={18} className="text-indigo-600" />Build skills. Grow globally.<ArrowUpRight size={14} /></Link>
         </div>
       </div>
     </div>

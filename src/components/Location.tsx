@@ -33,7 +33,7 @@ const Location = () => {
                 <Mail className="w-5 h-5 shrink-0 text-empower-green mr-3 mt-1" />
                 <div>
                   <h4 className="font-semibold">Email</h4>
-                  <a href="mailto:Empowerx01@gmail.com" className="text-sm break-all text-gray-600 hover:text-empower-green">Empowerx01@gmail.com</a>
+                  <a href="mailto:support@empowerx.uk" className="text-sm break-all text-gray-600 hover:text-empower-green">support@empowerx.uk</a>
                 </div>
               </div>
               

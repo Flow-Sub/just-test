@@ -1,15 +1,12 @@
 import React, { useState } from "react";
-import axios from "axios";
+import { navigateToWhatsApp } from "@/lib/whatsapp";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Mail, Phone, MessageSquare, Send } from "lucide-react";
-import { useToast } from "@/components/ui/use-toast";
 
 const BookCall = () => {
-  const { toast } = useToast();
-  const [isSubmitting, setIsSubmitting] = useState(false);
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -22,54 +19,14 @@ const BookCall = () => {
     setFormData((prev) => ({ ...prev, [id]: value }));
   };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    if (isSubmitting) return;
-    setIsSubmitting(true);
-
-    const airtableData = {
-      fields: {
-        "Full Name": formData.name,
-        "Email": formData.email,
-        "Phone Number": formData.phone,
-        "Message": formData.message,
-      },
-    };
-
-    try {
-      const response = await axios.post(
-        "https://api.airtable.com/v0/app6tkacMHylATKUY/tblAK0kO4ensZtUxq",
-        airtableData,
-        {
-          headers: {
-
-            "Content-Type": "application/json",
-          },
-        }
-      );
-
-      toast({
-        title: "Message Sent!",
-        description: "Thank you for reaching out. We'll get back to you soon.",
-      });
-
-      // Reset form after successful submission
-      setFormData({
-        name: "",
-        email: "",
-        phone: "",
-        message: "",
-      });
-    } catch (error) {
-      console.error("Error submitting to Airtable:", error);
-      toast({
-        title: "Submission Failed",
-        description: "An error occurred. Please try again later.",
-        variant: "destructive",
-      });
-    } finally {
-      setIsSubmitting(false);
-    }
+    navigateToWhatsApp("I'd like to get in touch.", {
+      "Full Name": formData.name,
+      Email: formData.email,
+      "Phone Number": formData.phone,
+      Message: formData.message,
+    });
   };
 
   return (
@@ -86,7 +43,7 @@ const BookCall = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-10 items-stretch">
           {/* Left: Contact Form */}
           <div className="bg-white p-6 sm:p-9 rounded-3xl border border-slate-200 shadow-sm">
-            <h3 className="text-xl font-bold text-slate-900 mb-2">Send us a message</h3><p className="text-sm text-slate-500 mb-7">A little about you and what you would like to achieve.</p>
+            <h3 className="text-xl font-bold text-slate-900 mb-2">Send us a message</h3><p className="text-sm text-slate-500 mb-7">Fill in your details, then send your message on WhatsApp.</p>
             <form onSubmit={handleSubmit} className="space-y-6">
               <div className="space-y-2">
                 <Label htmlFor="name">Full Name</Label>
@@ -134,8 +91,8 @@ const BookCall = () => {
                 />
               </div>
 
-              <Button type="submit" disabled={isSubmitting} className="w-full h-12 rounded-xl bg-slate-900 hover:bg-slate-800 text-white gap-2">
-                {isSubmitting ? "Sending..." : "Send Message"} <Send size={16} />
+              <Button type="submit" className="w-full h-12 rounded-xl bg-slate-900 hover:bg-slate-800 text-white gap-2">
+                Continue to WhatsApp <Send size={16} />
               </Button>
             </form>
           </div>
@@ -148,8 +105,8 @@ const BookCall = () => {
                 <h3 className="text-lg font-bold text-white">Email Us</h3>
                 <p className="text-slate-300 text-sm leading-relaxed mt-2">
                   Reach out anytime at{" "}
-                  <a href="mailto:Empowerx01@gmail.com" className="text-emerald-300 break-all hover:underline">
-                    Empowerx01@gmail.com
+                  <a href="mailto:support@empowerx.uk" className="text-emerald-300 break-all hover:underline">
+                    support@empowerx.uk
                   </a>
                 </p>
               </div>

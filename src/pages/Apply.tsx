@@ -1,5 +1,5 @@
 import { useState } from "react";
-import axios from "axios";
+import { navigateToWhatsApp } from "@/lib/whatsapp";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
@@ -115,67 +115,45 @@ const Apply = () => {
     setFormData((prev) => ({ ...prev, international: checked }));
   };
 
-  const handleSubmit = async (e: React.FormEvent) => {
-  e.preventDefault();
-  
-  const airtableData = {
-    fields: {
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+
+    if (!selectedCategory || !selectedProgram) {
+      toast({
+        title: "Choose your program",
+        description: "Please select a program category and program before continuing.",
+        variant: "destructive",
+      });
+      return;
+    }
+
+    const availablePrograms = selectedCategory === "Certifications"
+      ? [...programs.Certifications.Technical, ...programs.Certifications.Other]
+      : programs[selectedCategory as Exclude<keyof typeof programs, "Certifications">];
+    const programName = availablePrograms?.find(
+      (program) => program.toLowerCase().replace(/\s/g, "-") === selectedProgram
+    ) || selectedProgram;
+    const referralLabels: Record<string, string> = {
+      social: "Social Media",
+      friend: "Friend/Family",
+      search: "Search Engine",
+      advertisement: "Advertisement",
+      other: "Other",
+    };
+
+    navigateToWhatsApp("I'd like to apply for a program.", {
       "Full Name": formData.name,
-      "Email": formData.email,
-      "Phone": formData.phone,
-      "Program Category": selectedCategory,
-      "Program": selectedProgram
-        ? programs[selectedCategory]?.find(
-            (p) => p.toLowerCase().replace(/\s/g, "-") === selectedProgram
-          ) || selectedProgram
-        : "",
-      "Education": formData.education,
-      "Experience": formData.experience,
-      "Goals": formData.goals,
-      "Referral Source": formData.referral,
-      "International Students": formData.international ? "Yes" : "No",
-    },
+      Email: formData.email,
+      Phone: formData.phone,
+      "Program Category": selectedCategory === "ECommerce" ? "E-Commerce" : selectedCategory,
+      Program: programName,
+      Education: formData.education,
+      Experience: formData.experience,
+      Goals: formData.goals,
+      "Referral Source": referralLabels[formData.referral] || formData.referral,
+      "International Student": formData.international ? "Yes" : "No",
+    });
   };
-
-  try {
-    const response = await axios.post(
-      "https://api.airtable.com/v0/app6tkacMHylATKUY/tbl0wdhzwyPZHq5GE",
-      airtableData,
-      {
-        headers: {
-
-          "Content-Type": "application/json",
-        },
-      }
-    );
-
-    toast({
-      title: "Application Submitted!",
-      description: "We'll contact you soon with next steps.",
-    });
-
-    // Reset form after successful submission
-    setFormData({
-      name: "",
-      email: "",
-      phone: "",
-      education: "",
-      experience: "",
-      goals: "",
-      referral: "",
-      international: false,
-    });
-    setSelectedCategory("");
-    setSelectedProgram("");
-  } catch (error) {
-    console.error("Error submitting to Airtable:", error);
-    toast({
-      title: "Submission Failed",
-      description: "An error occurred. Please try again later.",
-      variant: "destructive",
-    });
-  }
-};
 
   return (
     <>
@@ -273,6 +251,7 @@ const Apply = () => {
                   </Label>
                   <Input
                     id="phone"
+                    type="tel"
                     placeholder="Enter your phone number"
                     required
                     value={formData.phone}
@@ -305,6 +284,7 @@ const Apply = () => {
                         setSelectedProgram("");
                       }}
                       value={selectedCategory}
+                      required
                     >
                       <SelectTrigger
                         id="category"
@@ -330,6 +310,7 @@ const Apply = () => {
                         onValueChange={setSelectedProgram}
                         disabled={!selectedCategory}
                         value={selectedProgram}
+                        required
                       >
                         <SelectTrigger
                           id="program"
@@ -459,11 +440,11 @@ const Apply = () => {
                   type="submit"
                   className="w-full py-4 rounded-xl bg-gradient-to-r from-empower-red to-empower-green hover:from-empower-red/90 hover:to-empower-green/90 text-white font-bold text-lg shadow-md hover:shadow-lg transition-all duration-300 hover:scale-105"
                 >
-                  Submit Application
+                  Continue to WhatsApp
                 </Button>
 
                 <p className="text-base text-gray-700 text-center mt-6">
-                  By submitting this form, you agree to our{" "}
+                  Send your completed application in WhatsApp to finish. By continuing, you agree to our{" "}
                   <a href="#" className="text-empower-green hover:underline font-semibold">
                     terms
                   </a>{" "}
